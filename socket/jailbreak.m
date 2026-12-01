@@ -69,12 +69,12 @@ int remount_rootfs(void) {
     return access("/", R_OK|W_OK);
 }
 
-int update_zebra_sources(void) {
-    mkdir(ZEBRA_SOURCES_PATH, 0755);
-    chown(ZEBRA_SOURCES_PATH, 501, 501);
+int update_melder_sources(void) {
+    mkdir(MELDER_SOURCES_PATH, 0755);
+    chown(MELDER_SOURCES_PATH, 0, 0);
 
-    unlink(ZEBRA_SOURCES_FILE);
-    FILE *file = fopen(ZEBRA_SOURCES_FILE, "w+");
+    unlink(MELDER_SOURCES_FILE);
+    FILE *file = fopen(MELDER_SOURCES_FILE, "w+");
     if (file == NULL) return -1;
     
     fprintf(file, "%s\n", APT_TELESPHOREO_REPO);
@@ -83,7 +83,6 @@ int update_zebra_sources(void) {
     fprintf(file, "%s\n", APT_CHARIZ_REPO);
     fprintf(file, "%s\n", APT_PACKIX_REPO);
     fprintf(file, "%s\n", APT_HAVOC_REPO);
-    fprintf(file, "%s\n", APT_ZEBRA_REPO);
     fprintf(file, "%s\n", APT_LUKEZGD_REPO);
 
     fflush(file);
@@ -127,18 +126,20 @@ int fixup_package_managers(bool first_install) {
     }
     
     if (old_zebra) {
-        print_log("[*] updating zebra...\n");
-        install_deb(bundle_path("zebra.deb"));
+        print_log("[*] uninstalling old zebra...\n");
+        run_bin("/usr/bin/dpkg", true, 2, "-r", "xyz.willy.zebra");
+        print_log("[*] installing melder...\n");
+        install_deb(bundle_path("melder.deb"));
     }
     
     show_non_default_apps();
-    update_zebra_sources();
+    update_melder_sources();
     uicache();
     return 0;
 }
 
 void verify_install(void) {
-    if (!file_exists("/Applications/Zebra.app/Zebra") && !file_exists("/Applications/Cydia.app/Cydia")) {
+    if (!file_exists("/Applications/Zebra.app/Zebra") && !file_exists("/Applications/Cydia.app/Cydia") && !file_exists("/Applications/Melder.app/Melder")) {
         fixup_package_managers(true);
     } else {
         NSMutableDictionary *dict = [[NSMutableDictionary alloc] initWithContentsOfFile:@"/var/mobile/Library/Preferences/com.apple.springboard.plist"];
@@ -215,8 +216,8 @@ int install_bootstrap(void) {
     status("[*] installing bootstrap...\n");
     extract_tar(bundle_path("bootstrap.tar"), "/");
 
-    status("[*] installing zebra...\n");
-    install_deb(bundle_path("zebra.deb"));
+    status("[*] installing melder...\n");
+    install_deb(bundle_path("melder.deb"));
 
     chmod("/private/var/mobile/Library/Preferences", 0777);
     fixup_package_managers(true);

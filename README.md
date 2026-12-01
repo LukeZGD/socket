@@ -9,7 +9,7 @@ https://ios.cfw.guide/installing-socket/
 ## Information:
 Jailbreak website: [https://socket-jb.app](https://socket-jb.app)<br>
 
-By default this jailbreak does NOT install Cydia, instead it uses [Zebra](https://github.com/zbrateam/Zebra)
+By default this jailbreak does NOT install Cydia, instead it uses [Melder](https://repo.k0.tel/depictions/com.koutsie.melder.html)
 
 As with all jailbreaks, there is NO WARRANTY with this software, so use at your own risk. 
 
@@ -18,4 +18,4 @@ If you have an issue please report it via this repo's issues tab.
   - [staturnz](https://github.com/staturnzz)
   - [kok3shidoll](https://github.com/kok3shidoll)
   - [planetbeing](https://github.com/planetbeing)
-  - [Zebra Team](https://github.com/zbrateam)
+  - [koutsie](https://repo.k0.tel/depictions/com.koutsie.melder.html)

@@ -11,7 +11,7 @@
 		2F2334EE2F51E8C000891730 /* memory.c in Sources */ = {isa = PBXBuildFile; fileRef = 2F2334EB2F51E8C000891730 /* memory.c */; };
 		2F2334EF2F51E8C000891730 /* oob_entry.c in Sources */ = {isa = PBXBuildFile; fileRef = 2F2334EC2F51E8C000891730 /* oob_entry.c */; };
 		2F2334F02F51E8C000891730 /* util.c in Sources */ = {isa = PBXBuildFile; fileRef = 2F2334ED2F51E8C000891730 /* util.c */; };
-		2F2334F62F51F13C00891730 /* zebra.deb in Resources */ = {isa = PBXBuildFile; fileRef = 2F2334F42F51F13600891730 /* zebra.deb */; };
+		2F2334F62F51F13C00891730 /* melder.deb in Resources */ = {isa = PBXBuildFile; fileRef = 2F2334F42F51F13600891730 /* melder.deb */; };
 		2F88BB7D2F5384BE0051CED5 /* tar in Resources */ = {isa = PBXBuildFile; fileRef = 2FC9C40F298DFF570078D39B /* tar */; };
 		2F88BB7F2F53857E0051CED5 /* bootstrap.tar in Resources */ = {isa = PBXBuildFile; fileRef = 2F88BB7E2F53857E0051CED5 /* bootstrap.tar */; };
 		2F8CBCF72F52153E00588E85 /* util.c in Sources */ = {isa = PBXBuildFile; fileRef = 2F8CBCF62F52153E00588E85 /* util.c */; };
@@ -40,7 +40,7 @@
 		2F2334F12F51E8C800891730 /* util.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = util.h; sourceTree = "<group>"; };
 		2F2334F22F51E8C800891730 /* memory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = memory.h; sourceTree = "<group>"; };
 		2F2334F32F51E8C800891730 /* oob_entry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = oob_entry.h; sourceTree = "<group>"; };
-		2F2334F42F51F13600891730 /* zebra.deb */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = zebra.deb; sourceTree = "<group>"; };
+		2F2334F42F51F13600891730 /* melder.deb */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = melder.deb; sourceTree = "<group>"; };
 		2F88BB7E2F53857E0051CED5 /* bootstrap.tar */ = {isa = PBXFileReference; lastKnownFileType = archive.tar; path = bootstrap.tar; sourceTree = "<group>"; };
 		2F8CBCF52F52153E00588E85 /* util.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = util.h; sourceTree = "<group>"; };
 		2F8CBCF62F52153E00588E85 /* util.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = util.c; sourceTree = "<group>"; };
@@ -138,7 +138,7 @@
 				2F88BB7E2F53857E0051CED5 /* bootstrap.tar */,
 				2FC9C40D298DFF570078D39B /* launchctl */,
 				2FC9C40F298DFF570078D39B /* tar */,
-				2F2334F42F51F13600891730 /* zebra.deb */,
+				2F2334F42F51F13600891730 /* melder.deb */,
 				2FC02086305B612E00EDA0E4 /* procyon.deb */,
 				2F205FBE29901A43009874C8 /* supporting files */,
 				2F205FB82990194B009874C8 /* exploit */,
@@ -223,7 +223,7 @@
 				2FC02088305B613700EDA0E4 /* procyon.deb in Resources */,
 				2F88BB7F2F53857E0051CED5 /* bootstrap.tar in Resources */,
 				2F88BB7D2F5384BE0051CED5 /* tar in Resources */,
-				2F2334F62F51F13C00891730 /* zebra.deb in Resources */,
+				2F2334F62F51F13C00891730 /* melder.deb in Resources */,
 				2FC9C3D9298DFB730078D39B /* LaunchScreen.storyboard in Resources */,
 				2FC9C3D6298DFB730078D39B /* Assets.xcassets in Resources */,
 				2F05ECFD299B358C00020F1B /* hack.ttf in Resources */,
