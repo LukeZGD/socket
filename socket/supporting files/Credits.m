@@ -50,7 +50,7 @@
                 [[UIApplication sharedApplication] openURL:[NSURL URLWithString:@"https://github.com/planetbeing"]];
                 break;
             case 3  :
-                [[UIApplication sharedApplication] openURL:[NSURL URLWithString:@"https://github.com/zbrateam"]];
+                [[UIApplication sharedApplication] openURL:[NSURL URLWithString:@"https://repo.k0.tel/depictions/com.koutsie.melder.html"]];
                 break;
         }
     }
